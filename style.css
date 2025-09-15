@@ -1,0 +1,156 @@
+
+    @media screen and (max-width:200px){
+        body{
+            background-color: rgb(118, 48, 183);
+            color:yellow;
+            font-size: small;
+            font-weight: bold;
+            
+
+    }}
+
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(59, 103, 142);
+    
+    
+}
+.imgy{
+    width: 120px;
+    height: auto;
+}
+
+
+#header{
+    display: flex;
+    font-size: 25px;
+    color:green;
+    background-color: rgb(172, 199, 199);
+    list-style: none;
+    text-transform: capitalize;
+    text-decoration: none;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding: 20px 80px;
+    box-shadow: 0 15px 0 rgb(240, 240, 245);
+}
+#nav1{
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;   
+    }
+    #nav1 li {
+        list-style: none;
+        text-decoration: none;
+        display:inline-flex;      
+    }
+    #nav1 a{
+        color: green;
+        text-decoration: none;
+        display: flex;
+        padding:0 15px;
+        font-size: 15px;
+    }
+    #nav1 a:hover    
+    {
+        color:black;
+        font-weight: 600px;
+        font-size:20px ;
+        transition: 1s ease;
+        text-decoration: underline blueviolet;
+    }
+   
+
+
+ #pic-display{
+    display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  background-color: blueviolet;
+ }
+
+
+.img1 {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.img1 img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.img1:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+
+
+        
+    
+
+       
+              
+    
+
+
+    .bt{
+        background-color: rgb(38, 150, 38);
+        color:blue;
+        text-align: center;
+        font-size: 25px;
+        border-radius: 8px;
+        padding: 0 15px;
+        border:none;  
+        text-transform:capitalize;      
+        
+    }
+    .bt:hover{
+        background-color: rgb(164, 164, 62);
+        color: black;
+        transition: 0.6s;
+     }
+    .mg1{
+        border:1px dotted grey;
+        border-radius: 8px;
+
+    }
+
+    .enter{
+        background-color: antiquewhite;
+        color:black;
+        width: 100%;
+        height: 200px;
+        border:1px green solid;
+        border-radius: 3px;
+        padding:15px; 
+        text-align: left;   
+        margin: 0;    
+    }
+    .enter:hover{
+        background-color: rgb(134, 134, 176);
+        color:blueviolet;
+        transition: 3s;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+    }
+.x{
+    text-align: center;
+    font-size: 29px;
+    font-weight: 600;
+    color:brown;
+
+}
+    
+    
+
+
